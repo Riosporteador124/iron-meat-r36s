@@ -14,6 +14,23 @@ Adquiere [Iron Meat en GOG](https://www.gog.com/es/game/iron_meat). Necesitas tu
 
 > **Antes de empezar** · Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva ironmeat-pc/saves/ para proteger tus partidas.
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Iron Meat.sh](src/Iron%20Meat.sh)
+
+Se incluyen los preparadores para consola y Windows y la integración de Unity. Los archivos de entrada, FPS y proyecto de C# de la carpeta source proceden también del paquete interno adapter-sources.zip.
+
+- [memory-session.sh](src/ironmeat-pc/compat/memory-session.sh)
+- [native-graphics.sh](src/ironmeat-pc/compat/native-graphics.sh)
+- [portcompat.sh](src/ironmeat-pc/compat/portcompat.sh)
+- [port_clocks.py](src/ironmeat-pc/port_clocks.py)
+- [preparar.py](src/ironmeat-pc/preparar.py)
+- [ironmeat_fps.c](src/ironmeat-pc/source/ironmeat_fps.c)
+- [IronMeatLocal.cs](src/ironmeat-pc/source/IronMeatLocal.cs)
+- [portlibs.sh](src/ironmeat-pc/compat/portlibs.sh)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/iron-meat-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Instalación
 
 1. Extrae iron-meat-r36s.zip en ports/ de la microSD. Deja Iron Meat.sh junto a ironmeat-pc/.
